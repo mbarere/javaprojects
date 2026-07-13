@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/HelloWorld/HelloWorld.iml" filepath="$PROJECT_DIR$/HelloWorld/HelloWorld.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Jav_encapsulation/Jav_encapsulation.iml" filepath="$PROJECT_DIR$/Jav_encapsulation/Jav_encapsulation.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Javaprojects.iml" filepath="$PROJECT_DIR$/.idea/Javaprojects.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Simple_interest calc/Simple_interest calc.iml" filepath="$PROJECT_DIR$/Simple_interest calc/Simple_interest calc.iml" />
+      <module fileurl="file://$PROJECT_DIR$/graphical user/graphical user.iml" filepath="$PROJECT_DIR$/graphical user/graphical user.iml" />
+      <module fileurl="file://$PROJECT_DIR$/java_GUI/java_GUI.iml" filepath="$PROJECT_DIR$/java_GUI/java_GUI.iml" />
+      <module fileurl="file://$PROJECT_DIR$/test/test.iml" filepath="$PROJECT_DIR$/test/test.iml" />
+    </modules>
+  </component>
+</project>
